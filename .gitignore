@@ -1,0 +1,8 @@
+# Obsidian 插件（各设备独立安装）
+.obsidian/plugins/
+.obsidian/workspace.json
+.obsidian/workspace.json.bak
+
+# 系统文件
+Thumbs.db
+.DS_Store
